@@ -1,6 +1,3 @@
-## Glossary
-
-
 **Admin**: Someone who is responsible for downloading the cvs file, pulling data from Coursera, populating and managing database
 
 **Instructor**: Someone who teaches a course, who might want to look at the data and statistics of the course they teach, and interact with the webapp to find specific data
