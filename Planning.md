@@ -17,8 +17,8 @@ and work on the the document
 
 ### December 2nd 2016:
 
-Finish up the document and add possible features with more dynamic UI, more interactive features on the from end, using javascript
-and testing should be done with framework like PHPUnit
+Finish up the document and add possible features with more dynamic UI, more interactive features on the from end, using javascript  
+testing should be done with framework like PHPUnit
 
 ## Task Assignment:
 
