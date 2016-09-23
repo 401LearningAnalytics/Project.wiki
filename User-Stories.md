@@ -29,7 +29,7 @@
 
 **AS1**: As an admin, I want to be able to upload the cvs file through the webapp and population the database with the data in the file
 
-**AS2**: As an admin, I want to look at the data I uploaded with details including editing time 
+**AS2**: As an admin, I want to look at the data I uploaded with details including the time the data was edited 
 
 **AS3**: As an admin, I want to make change and delete the data I uploaded
 
