@@ -20,6 +20,11 @@
 
 **IS10**: I want to see the countries of where the students are from as a chart 
 
+**IS11**: I want to see the grade of each student on their individual profile page
+
+**IS12**: I want to see the grade of a courage, the average, distribution and those who failed and top students
+
+
 ### Admin Stories
 
 **AS1**: As an admin, I want to be able to upload the cvs file through the webapp and population the database with the data in the file
