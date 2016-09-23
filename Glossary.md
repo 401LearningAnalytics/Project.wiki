@@ -6,22 +6,26 @@
 
 **Student**: Someone who participates in course(s) with their relevant data in the cvs files pulled from Coursera
 
-**Super Posters**: 
+**Super Posters**: Posters that post above certain number of posts, which is decided by the instructor
 
-**Quiz**: 
+**Quiz**: Part of the assessment, automatically-graded assignments used to test learner knowledge in a course 
 
-**Assignments**:
+**Peer Assignments**: The assignments that learners grade assignments for other learners. It is composed of instructions, prompts, and rubric parts
 
-**Peer**:
+**Course Progress**: A student's progress in the course marked as either "started" or complete
 
-**Programing Assignments**: 
+**Peer**: Fellow Learner in the same course
 
-**Course grade**:
+**Programing Assignments**: Assignments that require learners to write and run a computer program, including synchronously graded questions and asynchronously graded questions
 
-**Discussion**:
+**Course grade**: Details the learners' grades and passing states within a course
 
-**Feedback**:
+**Discussion**: Contains forums, forum posts, and vote information
 
-**Demographic**:
+**Feedback**: Contains information regarding user ratings to course content and courses
 
-**Rating**:
+**Demographic**: Demographic data based on user surveys
+
+**Rating**: The rating learners give to the course
+
+**Learners**: Describes learners' info, like when/where the user joined Coursera
