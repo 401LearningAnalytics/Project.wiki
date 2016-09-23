@@ -8,6 +8,6 @@ It includes the glossaries and user stories and design for the project
 
 [User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)
 
-UML Diagram
+[UML Diagram]()
 
 UI Design/Story Board
