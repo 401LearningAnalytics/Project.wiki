@@ -1,7 +1,8 @@
-### 1st Sprint by September 26th 2016:
+### September 26th 2016:
+Design document(User stories/Use cases), UML diagram, UI design graph/Story boarding, Task assignments
 
-### 2nd Sprint by October 17th 2016:
+### October 17th 2016:
 
-### 3rd Sprint by November 4th 2016:
+### November 4th 2016:
 
-### 4th Sprint by December 2nd 2016:
+### December 2nd 2016:
