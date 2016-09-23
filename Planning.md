@@ -23,6 +23,6 @@ Finish up the document and add possible features with more dynamic UI, more inte
 
 ### Prototype:
 
-Omar: Setting up cyber server, Uploading CVS file into Mysql Database
-Hong: Setting up database and build connection between front end and back end with PHP
-Wei: Front end UI design with HTML and javascript 
+**Omar**: Setting up cyber server, Uploading CVS file into Mysql Database
+**Hong**: Setting up database and build connection between front end and back end with PHP
+**Wei**: Front end UI design with HTML and javascript 
