@@ -1,4 +1,4 @@
-## ## Glossary
+## Glossary
 
 
 **Admin**: Someone who is responsible for downloading the cvs file, pulling data from Coursera, populating and managing database
