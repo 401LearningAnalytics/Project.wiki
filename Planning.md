@@ -22,7 +22,7 @@ testing should be done with framework like PHPUnit
 
 ## Task Assignment:
 
-### Prototype:
+### Prototype(by 17th October):
 
 **Omar**: Setting up cyber server, Uploading CVS file into Mysql Database
 
