@@ -2,7 +2,7 @@
 
 Gantt Chart  
 
-User Stories  
+[User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)  
 
 UML Diagram  
 
