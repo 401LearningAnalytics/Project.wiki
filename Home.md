@@ -10,7 +10,7 @@ The team members are Omar Almokdad, Wei Song and Hong Chen
 
 [User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)
 
-UI Design/Story Board
+[UI Design/Story Board]()
 
 [UML Diagram]()
  
