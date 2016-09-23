@@ -3,6 +3,7 @@ This is the wiki page for Coursera Analytics System
 It includes the glossaries and user stories and design for the project
 
 The team members are Omar Almokdad, Wei Song and Hong Chen  
+    
 
 [Glossary](https://github.com/401LearningAnalytics/Project/wiki/Glossary)
 
@@ -14,4 +15,5 @@ The team members are Omar Almokdad, Wei Song and Hong Chen
 
 [UML Diagram]()  
 
+    
 September 2016
