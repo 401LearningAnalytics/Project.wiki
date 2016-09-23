@@ -4,6 +4,7 @@ It includes the glossaries and user stories and design for the project
 
 The team members are Omar Almokdad, Wei Song and Hong Chen
 
+
 [Glossary](https://github.com/401LearningAnalytics/Project/wiki/Glossary)
 
 [Planning](https://github.com/401LearningAnalytics/Project/wiki/Planning)
@@ -13,5 +14,6 @@ The team members are Omar Almokdad, Wei Song and Hong Chen
 [UI Design/Story Board]()
 
 [UML Diagram]()
+
  
-  September 2016
+September 2016
