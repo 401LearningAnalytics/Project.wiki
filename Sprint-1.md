@@ -6,6 +6,6 @@ Gantt Chart
 
 [User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)  
 
-UML Diagram  
+[UML Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/UML_Sprint_1.jpeg)  
 
 Storyboard  
