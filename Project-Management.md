@@ -6,7 +6,7 @@ Design document(User stories), UML diagram, UI design graph/Story boarding
 **Task Assignment**:  
 Omar: Setting up Cybera server and Gantt Chart  
 Hong: User Stories, UML diagram and planning  
-Wei: UI and prototype Design and help with requirements  
+Wei: UI and prototype Design and Storyboard  
 
   
 ## Sprint 2:
