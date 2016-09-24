@@ -4,11 +4,17 @@ It includes the glossaries and user stories and design for the project
 
 The team members are Omar Almokdad, Wei Song and Hong Chen  
 
-Sprint 
+## Sprints  
 
-[Sprint 1](https://github.com/401LearningAnalytics/Project/wiki/Sprint-1)
+[Sprint 1](https://github.com/401LearningAnalytics/Project/wiki/Sprint-1) by September 26  
 
-  
+Sprint 2 by October 17  
+
+Sprint 3 by November 4  
+
+Sprint 4 by November 21  
+
+Sprint 5 by December 2  
   
 
 ## All stuff goes here:
