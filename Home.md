@@ -4,14 +4,14 @@ It includes the glossaries and user stories and design for the project
 
 The team members are Omar Almokdad, Wei Song and Hong Chen  
 
+Sprint 
+
 [Sprint 1](https://github.com/401LearningAnalytics/Project/wiki/Sprint-1)
 
   
   
-  
-  
 
-**All stuff goes here**:
+## All stuff goes here:
 
 [Glossary](https://github.com/401LearningAnalytics/Project/wiki/Glossary)
 
