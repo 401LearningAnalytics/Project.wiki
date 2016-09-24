@@ -28,9 +28,9 @@ Finish User Stories IS4, IS6, IS11, AS2, AS3
 By this sprint, the app should have individual pages for each student and each course along with the basic information like grade on the individual pages.
 
 **Task Assignment(tentative)**:  
-Omar: User Stories IS4, AS2, AS3, make individual student report page
-Hong: User Stories IS6, IS11, make individual course report page
-Wei: Create interactive elements/UI design on the web page for individual student and course
+Omar: User Stories IS4, AS2, AS3, make individual student report page  
+Hong: User Stories IS6, IS11, make individual course report page  
+Wei: Create interactive elements/UI design on the web page for individual student and course  
 
    
 ## Sprint 4:
@@ -41,10 +41,10 @@ By this sprint, the app should have all of the necessary features of course data
 and work on the document and add possible features with more dynamic UI, more interactive features on the from end, using javascript  
 
 **Task Assignment(tentative)**:  
-Omar: User Stories IS5, IS8, do the statistics and analysis for quizzes  
+Omar: User Stories IS5, IS8, do the statistics and analysis for quizzes   
 Hong: User Stories IS7, IS10, do the statistics for forum and demographics  
 Wei: User Stories IS9, IS12, do the interactive charts for quizzes grades  
-and documentation is assignment for every team member
+and documentation is assignment for every team member  
    
 ## Sprint 5:
 
@@ -52,6 +52,6 @@ and documentation is assignment for every team member
 Debugging and finish testing, which should be done with framework like PHPUnit. Also finish up documentation
 
 **Task Assignment(tentative)**:  
-Omar: testing, debugging and documentation
-Hong: testing debugging and documentation 
-Wei:  front end polish up and documentation  
+Omar: testing, debugging and documentation  
+Hong: testing debugging and documentation   
+Wei:  front end polish up and documentation    
