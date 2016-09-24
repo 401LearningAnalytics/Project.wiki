@@ -22,7 +22,7 @@
 
 **IS11**: I want to see the grade of each student on their individual profile page
 
-**IS12**: I want to see the grade of a courage, the average, distribution and those who failed and top students
+**IS12**: I want to see the grade of a course, the average, distribution and those who failed and top students
 
 
 ### Admin Stories
