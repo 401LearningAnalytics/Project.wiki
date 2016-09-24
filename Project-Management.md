@@ -1,4 +1,4 @@
-### Sprint 1:
+## Sprint 1:
 
 **Planning**:  
 Design document(User stories), UML diagram, UI design graph/Story boarding
@@ -9,7 +9,7 @@ Hong: User Stories, UML diagram and planning
 Wei: UI and prototype Design and help with requirements
 
   
-### Sprint 2:
+## Sprint 2:
 
 **Planning**:  
 Finish User Stories IS1, IS2, IS3, AS1, AS4
@@ -21,7 +21,7 @@ Hong: User Stories IS1, IS2, IS3, set up database connection to backend with PHP
 Wei: UI Design for the front end and help finish the user stories for this sprint
 
    
-### Sprint 3:
+## Sprint 3:
 
 **Planning**:  
 Finish User Stories IS4, IS6, IS11, AS2, AS3
@@ -33,7 +33,7 @@ Hong: User Stories
 Wei: User Stories
 
    
-### Sprint 4:
+## Sprint 4:
 
 **Planning**:  
 Finish User Stories IS5, IS7, IS8, IS9, IS10, IS12
@@ -47,7 +47,7 @@ Hong: User Stories
 Wei: User Stories
 
    
-### Sprint 5:
+## Sprint 5:
 
 **Planning**:  
 Debugging and finish testing, which should be done with framework like PHPUnit. Also finish up documentation
