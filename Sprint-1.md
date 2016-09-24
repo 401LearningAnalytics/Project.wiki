@@ -1,4 +1,4 @@
-[Planning](https://github.com/401LearningAnalytics/Project/wiki/Planning)   
+[Project Management](https://github.com/401LearningAnalytics/Project/wiki/Project-Management)   
 
 Gantt Chart  
 
