@@ -6,6 +6,8 @@ Gantt Chart
 
 [User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)  
 
-[UML Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/UML_Sprint_1.jpeg)  
+[UML Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/UML_Sprint_1.jpeg) 
+ 
+[Storyboard Flow Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Workflow.jpeg)
 
-[Storyboard](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Storyboard.pdf)  
+[Storyboard Sketches](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Storyboard.pdf)  
