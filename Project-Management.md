@@ -1,7 +1,7 @@
 ## Sprint 1:
 
 **Planning**:  
-Design document(User stories), UML diagram, UI design graph/Story boarding
+Design document(User stories), UML diagram, UI design graph/Story boarding, Gantt Chart, Project Overview
 
 **Task Assignment**:  
 Omar: Setting up Cybera server and Gantt Chart  
