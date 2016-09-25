@@ -10,8 +10,9 @@ Gantt Chart
 
 [UML Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/UML_Sprint_1.jpeg) 
 
+[Storyboard Sketches](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Storyboard.pdf)  
+
 [Storyboard Flow Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Workflow.jpeg)
 
-[Storyboard Sketches](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Storyboard.pdf)  
 
 [Glossary](https://github.com/401LearningAnalytics/Project/wiki/Glossary)  
