@@ -27,7 +27,7 @@ Sprint 5 (by December 2)
 
 [Project Overview](https://github.com/401LearningAnalytics/Project/wiki/Project-Overview)  
 
-Gantt Chart  
+[Gantt Chart](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Gantt%20Chart.pdf)
 
 [UML Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/UML_Sprint_1.jpeg) 
 
