@@ -4,7 +4,7 @@
 
 [Project Overview](https://github.com/401LearningAnalytics/Project/wiki/Project-Overview)  
 
-Gantt Chart  
+[Gantt Chart](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Gannt%20Chart.pdf)  
 
 [User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)  
 
