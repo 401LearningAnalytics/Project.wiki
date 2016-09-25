@@ -25,9 +25,15 @@ Sprint 5 (by December 2)
 
 [User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Stories)
 
-[UI Design/Story Board]()
+[Project Overview](https://github.com/401LearningAnalytics/Project/wiki/Project-Overview)  
 
-[UML Diagram]()  
+Gantt Chart  
+
+[UML Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/UML_Sprint_1.jpeg) 
+
+[Storyboard Sketches](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Storyboard.pdf)  
+
+[Storyboard Flow Diagram](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%201%20Doc/Workflow.jpeg)
 
     
 September 2016
