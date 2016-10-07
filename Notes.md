@@ -33,5 +33,5 @@ remove IS1
 IS8, IS14
 IS14 per course work
 
-drop IS10
+drop IS10, IS1, AS4
 
