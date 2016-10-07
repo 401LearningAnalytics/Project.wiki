@@ -3,8 +3,8 @@ D3 JS
 Priority:  
 student indicator  
 Individual student   
-IS2  
-IS3  
+IS2   
+IS3  ---> no forum
 IS4  
 IS5  
 IS11  
@@ -18,5 +18,20 @@ IS14
 dwut
 
 
+
+
 Oct 7th
+
+course page
+green yellow red
+
+First
+
+remove IS1 
+
+
+IS8, IS14
+IS14 per course work
+
+drop IS10
 
