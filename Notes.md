@@ -27,8 +27,6 @@ green yellow red
 
 First
 
-remove IS1 
-
 
 IS8, IS14
 IS14 per course work
