@@ -12,7 +12,7 @@ Wei: UI and prototype Design and Storyboard
 ## Sprint 2:
 
 **Planning**:  
-Finish User Stories IS1, IS2, IS3, AS1, AS4
+Finish User Stories IS2, IS3, AS1
 The prototype should allow user(admin) to upload data into database and allow instructor to use some basic features including looking at student list, student performance and individual student profile page with basic information like grade
 
 **Task Assignment(tentative)**:  
