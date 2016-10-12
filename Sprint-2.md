@@ -1,1 +1,3 @@
 [Updated Gantt Chart](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%202%20Doc/Updated%20Gantt%20Chart.pdf)  
+
+[Updated User Story](https://github.com/401LearningAnalytics/Project/wiki/User-Story-Update)  
