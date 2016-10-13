@@ -24,7 +24,7 @@
 
 **IS12**: I want to see the grade summary of students in a course, the average, distribution and those who failed and top students
 
-**IS13**: I want to see how often each video is viewed  
+**IS13**: I want to see how often each video is viewed   #### MIGHT DROP, NO VIDEO DATA
 
 **IS14**: I want to click on a homework/coursework and get a summary including the average and distribution of it  
 
