@@ -1,6 +1,6 @@
 ### Instructor Stories
 
-**IS1**: As an instructor, I want to log in and the system will show all the classes I have access to  
+**IS1**: As an instructor, I want to see all the course and summary once i get into main instructor page
 
 **IS2**: As an instructor, I want to look at a list of students participating in the course, which will sorted by the first letter of Last name
 
@@ -18,7 +18,7 @@
 
 **IS9**: I want to see the students who are above/below average on each quiz
 
-**IS10**: I want to see the countries of where the students are from as a chart*****   
+// **IS10**: I want to see the countries of where the students are from as a chart  //DROP IS10 user story
 
 **IS11**: I want to see the grade of each student on their individual profile page and prediction of their grade based on the grades they've got so far
 
@@ -36,4 +36,3 @@
 
 **AS3**: As an admin, I want to make change and delete the data I uploaded
 
-**AS4**: As an admin, I want to be warned if I uploaded the wrong cvs file, and the data won’t be uploaded in the database******
