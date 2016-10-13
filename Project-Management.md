@@ -30,7 +30,7 @@ By this sprint, the app should have individual pages for each student and each c
 **Task Assignment(tentative)**:  
 Omar: User Stories IS4, AS2, AS3, make individual student report page  
 Hong: User Stories IS6, IS11, make individual course report page  
-Wei: Create interactive elements/UI design on the web page for individual student and course  
+Wei: Create interactive elements/UI design on the main page and summary
 
    
 ## Sprint 4:
