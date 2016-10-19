@@ -9,3 +9,5 @@
 [Updated Storyboard Sketches](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%202%20Doc/Storyboard_Update.pdf)  
 
 [Updated User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Story-Update)  
+
+[Documentation](https://github.com/401LearningAnalytics/Project/blob/master/README.md)
