@@ -11,4 +11,4 @@
 [Updated User Stories](https://github.com/401LearningAnalytics/Project/wiki/User-Story-Update)  
 
 [Documentation](https://github.com/401LearningAnalytics/Project/blob/master/README.md)
-[Server Side Docs](https://github.com/401LearningAnalytics/Project/tree/master/server_side)
+/[Server Side Docs](https://github.com/401LearningAnalytics/Project/tree/master/server_side)
