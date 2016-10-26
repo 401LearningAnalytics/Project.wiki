@@ -28,7 +28,7 @@
 
 **UI Design [20/25]**
 
-Wireframes are not realistic. 
+* Wireframes are not realistic. 
 
 **Code [15/15]**
 
