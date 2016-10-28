@@ -16,7 +16,7 @@ Finish User Stories IS2, IS3, AS1
 The prototype should allow user(admin) to upload data into database and allow instructor to use some basic features including looking at student list, student performance and individual student profile page with basic information like grade
 
 **Task Assignment(tentative)**:  
-Omar: User Stories AS1, AS4, upload CSV file into Mysql and populate the database  
+Omar: User Stories AS1, upload CSV file into Mysql and populate the database  
 Hong: User Stories IS1, IS2, IS3, set up database connection to backend with PHP  
 Wei: UI Design for the front end and help finish the user stories for this sprint  
 
@@ -24,11 +24,11 @@ Wei: UI Design for the front end and help finish the user stories for this sprin
 ## Sprint 3:
 
 **Planning**:  
-Finish User Stories IS4, IS6, IS11, AS2, AS3
+Finish User Stories IS4, IS6, IS11, AS2
 By this sprint, the app should have individual pages for each student and each course along with the basic information like grade on the individual pages.
 
 **Task Assignment(tentative)**:  
-Omar: User Stories IS4, AS2, AS3, make individual student report page  
+Omar: User Stories IS4, AS2 make individual student report page  
 Hong: User Stories IS6, IS11, make individual course report page  
 Wei: Create interactive elements/UI design on the main page and summary
 
