@@ -1,28 +1,28 @@
+> Bold = In the Minimum Viable Product (MVP)
+
 ### Instructor Stories
 
-**IS1**: As an instructor, I want to see all the course and summary once i get into main instructor page
+**IS1**: As an instructor, I want to see all the courses I teach (just the 5) and a quick summary under each in the main instructor page.
 
-**IS2**: As an instructor, I want the summary of each course in main page showing the percentage of student who are doing good/satisfactory/unsatisfactory
+**IS2**: As an instructor, I want the quick summary of each course in main page showing the percentage of student who are doing good/satisfactory/unsatisfactory.
 
-**IS3**: As an instructor, I want to look at a list of students(shown as ID) who belong to each of those category, good/satisfactory/unsatisfactory, under each course by clicking on the course summary
+**IS3**: As an instructor, I want to see the statistics about a specific course in the course's summary page.
 
-**IS4**: As an instructor, I want to know how a specific student is doing by clicking on the ID and get a report of the student
+**IS4**: As an instructor, I want to see a graph of all the students who have taken a course by plotting their progress against their performance inside the course summary page.
 
-**IS5**: I want to see the percentage the student get in the quiz and where it is compared to the average, whether it is passing grade, and is there a trend for passing the course for this student.
+**IS5**: As an instructor, I want to see the grade summary of students in a course, the average, distribution and those who failed and top students in the plot defined in IS4.
 
-**IS6**: I want to see the statistics about one specific course in a series by clicking on the course and opening a new page of report
+**IS6**: As an instructor, I want to click on a plot point on the plot defined in IS4 to get to a report of the student corresponding.
 
-IS7: I want to have a summary report of how many students are active, how active in the discussion forum as a chart
+**IS7**: As an instructor, I want to see the percentages the student gets in their quizzes and how it compares to the course average, whether it is passing grade, and the trend of the student until now in the student summary page.
 
-IS8: I want to see the distribution of marks in each quiz of one course and a distribution showing number of attempts
+**IS8**: As an instructor, I want to see distributions of marks, and attempts in each quiz under a course by following a link in the course summary page.
 
-IS9: I want to see the students who are above/below average on each quiz
+**IS9**: As an instructor, in the charts defined in IS8, I want to see a differentiation between above/below average on each quiz.
 
-**IS10**: I want to see the grade of each student on their individual profile page and prediction of their grade based on the grades they've got so far
+IS10: I want to click on a homework/coursework and get a summary including the average and distribution of it  
 
-**IS11**: I want to see the grade summary of students in a course, the average, distribution and those who failed and top students (in scatter plot)
-
-IS12: I want to click on a homework/coursework and get a summary including the average and distribution of it  
+IS11: As an instructor, I want to have a summary report of student activity on each course's forum as a chart in the course summary page.
 
 ### Admin Stories
 
