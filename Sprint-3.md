@@ -16,4 +16,4 @@
 (https://github.com/401LearningAnalytics/Project/wiki/User-Story-Update)
 
 [New updated Docs]
-(https://github.com/401LearningAnalytics/Project/blob/master/docs/index.html)
+(https://cdn.rawgit.com/401LearningAnalytics/Project/master/docs/index.html)
