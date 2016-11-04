@@ -10,7 +10,7 @@ The team members are Omar Almokdad, Wei Song and Hong Chen
 
 [Sprint 2](https://github.com/401LearningAnalytics/Project/wiki/Sprint-2) (by October 17)  
 
-Sprint 3 (by November 4)  
+[Sprint 3](https://github.com/401LearningAnalytics/Project/wiki/Sprint-3) (by November 4)  
 
 Sprint 4 (by November 21)  
 
