@@ -15,5 +15,8 @@
 [User Stories]
 (https://github.com/401LearningAnalytics/Project/wiki/User-Story-Update)
 
-[New updated Docs]
+[New Updated Docs]
 (https://cdn.rawgit.com/401LearningAnalytics/Project/master/docs/index.html)
+
+[New Updated UI Test]
+(https://github.com/401LearningAnalytics/Project/tree/master/UiTest)
