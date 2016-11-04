@@ -14,3 +14,6 @@
 
 [User Stories]
 (https://github.com/401LearningAnalytics/Project/wiki/User-Story-Update)
+
+[New updated Docs]
+(https://github.com/401LearningAnalytics/Project/blob/master/docs/index.html)
