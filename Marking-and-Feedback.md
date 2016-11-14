@@ -38,3 +38,15 @@
 
 * Your Gantt chart is hard to follow. Either add a short description of the story to the chart or add a description of each story code at the end of the document.
 
+***
+
+## **Sprint 3 [85/100]**
+**Code, Documentation, and Testing [60/5/10]**
+
+* Most of the documentation is empty!
+
+* Selenium tests don't seem functional. Geckodriver system property is not defined!
+
+* UI needs work
+
+**Project Managment [10/10]**
