@@ -6,11 +6,11 @@
 
 **IS2**: As an instructor, I want the quick summary of each course in main page showing the percentage of student who are doing good/satisfactory/unsatisfactory. (DONE)
 
-**IS3**: As an instructor, I want to see the statistics about a specific course in the course's summary page.
+**IS3**: As an instructor, I want to see the statistics about a specific course in the course's summary page.(DONE)
 
 **IS4**: As an instructor, I want to see a graph of all the students who have taken a course by plotting their progress against their performance inside the course summary page. (DONE)
 
-**IS5**: As an instructor, I want to see the grade summary of students in a course, the average, distribution and those who failed and top students in the plot defined in IS4. 
+**IS5**: As an instructor, I want to see the grade summary of students in a course, the average, distribution and those who failed and top students in the plot defined in IS4. (DONE)
 
 **IS6**: As an instructor, I want to click on a plot point on the plot defined in IS4 to get to a report of the student corresponding. (DONE)
 
