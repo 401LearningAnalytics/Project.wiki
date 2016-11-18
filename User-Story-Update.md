@@ -16,7 +16,7 @@
 
 **IS7**: As an instructor, I want to see the percentages the student gets in their quizzes and other components in the student summary page. (DONE)
 
-**IS8**: As an instructor, I want to see distributions of marks, and attempts in each quiz under a course by following a link in the course summary page. 
+**IS8**: As an instructor, I want to see distributions of marks, and attempts in each quiz under a course by following a link in the course summary page. (DONE)
 
 **IS9**: As an instructor, in the charts defined in IS8, I want to see a differentiation between above/below average on each quiz. 
 
