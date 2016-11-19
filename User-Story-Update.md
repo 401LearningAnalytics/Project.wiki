@@ -18,7 +18,7 @@
 
 **IS8**: As an instructor, I want to see distributions of marks, and attempts in each quiz under a course by following a link in the course summary page. (DONE)
 
-**IS9**: As an instructor, in the charts defined in IS8, I want to see a differentiation between above/below average on each quiz. 
+**IS9**: As an instructor, in the charts defined in IS8, I want to see a differentiation between above/below average on each quiz. (DONE)
 
 IS10: I want to click on a homework/coursework and get a summary including the average and distribution of it  
 
