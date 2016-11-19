@@ -1,4 +1,4 @@
-#** Short Description**
+#Short Description
 This project is implemented by using MYSQL, PHP and Javascript.
 
 The DNS server address is 162.246.157.230. The system of the server is ubuntu 14.04. 
