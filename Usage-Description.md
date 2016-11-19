@@ -13,12 +13,12 @@ After uploading, using a text editor to open concsv.php
 [ex. sudo gedit /var/www/html/Project/ui/main/usage/concsv.php]  
 Change the name of the filename in line 19 and course_id in line 30.
 If the new data of the course is  
-                 Introduction to Software Product Management, change to intro.csv and DYv7azSfEeWgIQ7IEhB31Q  
-                 Agile Planning for Software Products, change to agile_plan.csv and NpTR4zVwEeWfzhKP8GtZlQ  
-                 Client Needs and Software Requirements, change to client_needs.csv and EdKScTVwEeWW9BKhJ4xW0Q  
-                 Reviews and Metrics for Software Improvements, change to review.csv and ywoUFzVxEeWWBQrVFXqd1w  
-                 Software Product Management Capstone, change to soft_mana.csv and 99SZyjVxEeW6RApRXdjJPw  
-                 Software Processes and Agile Practices, change to soft_process.csv and 6lQZLjVvEeWfzhKP8GtZlQ  
+                 Introduction to Software Product Management, change to  intro.csv and DYv7azSfEeWgIQ7IEhB31Q  
+                 Agile Planning for Software Products, change to  agile_plan.csv and NpTR4zVwEeWfzhKP8GtZlQ  
+                 Client Needs and Software Requirements, change to  client_needs.csv and EdKScTVwEeWW9BKhJ4xW0Q  
+                 Reviews and Metrics for Software Improvements, change to  review.csv and ywoUFzVxEeWWBQrVFXqd1w  
+                 Software Product Management Capstone, change to  soft_mana.csv and 99SZyjVxEeW6RApRXdjJPw  
+                 Software Processes and Agile Practices, change to  soft_process.csv and 6lQZLjVvEeWfzhKP8GtZlQ  
 
 Then running concsv.php by this link  
 http://162.246.157.230/Project/ui/main/usage/concsv.php  
