@@ -2,3 +2,6 @@
 
 [New Updated Docs]
 (https://rawgit.com/401LearningAnalytics/Project/master/docs/index.html)  
+
+[Usage Description]
+(https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
