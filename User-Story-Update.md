@@ -28,4 +28,4 @@ IS11: As an instructor, I want to have a summary report of student activity on e
 
 **AS1**: As an admin, I want to be able to upload cvs files through the webapp and populate the database with the data in the file (DONE)
 
-AS2: As an admin, I want to make change and delete the data I uploaded
+AS2: As an admin, I want to be able to upload he zip file Coursea provides to populate the database.
