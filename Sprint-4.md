@@ -5,3 +5,6 @@
 
 [Usage Description]
 (https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
+
+[UI Test]
+(https://github.com/401LearningAnalytics/Project/tree/master/UiTest)
