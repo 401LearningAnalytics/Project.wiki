@@ -7,7 +7,7 @@
 (https://github.com/401LearningAnalytics/Project/tree/master/ui)
 
 [Documentation]
-(https://rawgit.com/401LearningAnalytics/Project/master/docs/index.html)  
+(https://rawgit.com/401LearningAnalytics/Project/master/doc/doc.html)  
 
 [Usage Description]
 (https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
