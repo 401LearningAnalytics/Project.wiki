@@ -5,7 +5,16 @@ The DNS server address is 162.246.157.230. The system of the server is Ubuntu 14
 
 The system has to be Ubuntu or xUbuntu 14.04. The version of Ubuntu 16.04 does not support PHP5 any more and the default PHP is version 7. PHP7 does not provide any extensions to MYSQL and also not working if change PHP version to 5 on Ubuntu 16.04.
 
+
+
+
 ##Usage
+
+#Adding Data:  
+To create database and all the tables, open webpage /server_side/create_database.php(opening more than once will cause error of that tables already exist, already created on the server)
+
+need to set Max Upload Size and Max Post Size in php.init to allow large file uploading
+
 If the instructor wants to add more data into the database, go to http://162.246.157.230/Project/server_side/index.php
 and select needed csv files to upload to database.
 
@@ -23,8 +32,16 @@ If the new data of the course is
 Then running concsv.php by this link  
 http://162.246.157.230/Project/ui/main/usage/concsv.php  
 and you will get a csv file. The location of the file is the browser default download location.
-
+  
 Put these csv files into csv_file folder.  
 [ex. sudo mv intro.csv agile_plan.csv /var/www/html/Project/ui/main/usage/csv_file]
-
+  
 Then new data will be shown on those charts.
+  
+#UI:  
+On clicking the dots on the chart in the main course pages, it redirects to the corresponding the individual student page, in which there're charts of all the courses the charts show each component and the grades in them that the students get for each of the courses
+  
+for components that students didn't finish or courses the students didn't take, the chart will show values of 0
+  
+for the course that students take but didn't complete the quiz, the module names will be shown on the chart with a value of 0
+  
