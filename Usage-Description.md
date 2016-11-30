@@ -10,7 +10,7 @@ The system has to be Ubuntu or xUbuntu 14.04. The version of Ubuntu 16.04 does n
 
 ##Usage
 
-#Adding Data:  
+###Adding Data:  
 To create database and all the tables, open webpage /server_side/create_database.php(opening more than once will cause error of that tables already exist, already created on the server)
 
 need to set Max Upload Size and Max Post Size in php.init to allow large file uploading
@@ -38,7 +38,7 @@ Put these csv files into csv_file folder.
   
 Then new data will be shown on those charts.
   
-#UI:  
+###UI:  
 On clicking the dots on the chart in the main course pages, it redirects to the corresponding the individual student page, in which there're charts of all the courses the charts show each component and the grades in them that the students get for each of the courses
   
 for components that students didn't finish or courses the students didn't take, the chart will show values of 0
