@@ -16,7 +16,7 @@
   
   
   
-# Task Assignment:
+## Task Assignment:
   
 **Wei Song**:   
 Gantt chart, prototype, documentation, UI design, performance vs process chart, student page, UI fixes, client documentation  
@@ -35,7 +35,7 @@ AS2, Testing
   
   
   
-# Line of Code:
+## Line of Code:
 
 PHP: 5000 +  
 HTML(excluding Documentation): 1000 +  
