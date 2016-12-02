@@ -17,6 +17,7 @@
   
   
 **Task Assignment:**  
+  
 Wei Song:  Gantt chart, prototype, documentation, UI design, performance vs process chart, student page, UI fixes, client documentation  
 IS2, IS3, IS4, IS5, IS6  
   
