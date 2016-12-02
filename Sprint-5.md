@@ -20,14 +20,17 @@
   
 Wei Song:   
 Gantt chart, prototype, documentation, UI design, performance vs process chart, student page, UI fixes, client documentation  
+  
 IS2, IS3, IS4, IS5, IS6  
   
 Hong Chen:  
 user stories design, story board, database initialization, student page charts, quiz summary chart, quiz average chart  
+  
 IS6, IS7, IS8, IS9, AS1  
   
 Omar Almokdad:  
 Cybera setup, user stories update, UI testing, multiple file uploading  
+  
 AS2, Testing  
   
   
