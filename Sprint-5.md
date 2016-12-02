@@ -24,12 +24,12 @@ Gantt chart, prototype, documentation, UI design, performance vs process chart, 
 IS2, IS3, IS4, IS5, IS6  
   
 **Hong Chen**:  
-user stories design, story board, database initialization, student page charts, quiz summary chart, quiz average chart  
+user stories design, story board, single file uploading, database initialization, student page charts, quiz summary chart, quiz average chart  
   
 IS6, IS7, IS8, IS9, AS1  
   
 **Omar Almokdad**:  
-Cybera setup, user stories update, UI testing, multiple file uploading  
+Cybera setup, user stories update, UI testing, multiple file uploading, client documentation    
   
 AS2, Testing  
   
