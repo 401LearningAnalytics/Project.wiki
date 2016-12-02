@@ -16,6 +16,11 @@ Typing following into command terminal:
 Test if Apache working or not, go to http://127.0.0.1
 
 
+###2. Install MySQL  
+<code>sudo apt-get install mysql-server php5-mysql</code>  
+During the installation, your server will ask you to select and confirm a password for the MySQL "root" user. This is an administrative account in MySQL that has increased privileges. Think of it as being similar to the root account for the server itself (the one you are configuring now is a MySQL-specific account however).
+
+
 ##Usage
 
 ###Adding Data:  
