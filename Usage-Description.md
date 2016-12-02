@@ -68,7 +68,6 @@ Then new data will be shown on those charts.
 ###UI:  
 On clicking the dots on the chart in the main course pages, it redirects to the corresponding the individual student page, in which there're charts of all the courses the charts show each component and the grades in them that the students get for each of the courses
   
-for components that students didn't finish or courses the students didn't take, the chart will show values of 0
+for components that students didn't finish or courses the students didn't take, the chart will not show; only the columns of courses taken
   
-for the course that students take but didn't complete the quiz, the module names will be shown on the chart with a value of 0
-  
+for the course that students take but didn't complete the quiz, the module names will not be shown on the chart   
