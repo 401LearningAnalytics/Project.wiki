@@ -7,3 +7,9 @@
 
 [Usage Description]
 (https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
+
+[Backend Testing]
+(https://github.com/401LearningAnalytics/Project/tree/master/test)
+
+[UI Testing]
+(https://github.com/401LearningAnalytics/Project/tree/master/UiTest)
