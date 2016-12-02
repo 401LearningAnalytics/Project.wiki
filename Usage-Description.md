@@ -7,6 +7,10 @@ The system has to be Ubuntu or xUbuntu 14.04. The version of Ubuntu 16.04 does n
 
 
 
+##Installation Steps
+
+###1. Install Apache
+
 
 ##Usage
 
@@ -19,7 +23,7 @@ If the instructor wants to add more data into the database, go to http://162.246
 and select needed csv files to upload to database.
 
 After uploading, using a text editor to open concsv.php  
-[ex. sudo gedit /var/www/html/Project/ui/main/usage/concsv.php]  
+[ex. <code>sudo gedit /var/www/html/Project/ui/main/usage/concsv.php</code>]  
 Change the name of the filename in line 19 and course_id in line 30.
 If the new data of the course is  
                  Introduction to Software Product Management, change to intro.csv and DYv7azSfEeWgIQ7IEhB31Q  
