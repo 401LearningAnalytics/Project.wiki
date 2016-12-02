@@ -38,7 +38,7 @@ http://162.246.157.230/Project/ui/main/usage/concsv.php
 and you will get a csv file. The location of the file is the browser default download location.
   
 Put these csv files into csv_file folder.  
-[ex. sudo mv intro.csv agile_plan.csv /var/www/html/Project/ui/main/usage/csv_file]
+[ex. <code>sudo mv intro.csv agile_plan.csv /var/www/html/Project/ui/main/usage/csv_file</code>]
   
 Then new data will be shown on those charts.
   
