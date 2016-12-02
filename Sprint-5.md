@@ -17,5 +17,6 @@
 **Line of Code:**
 
 PHP: 5000 +  
-HTML: 1000 +  
-JavaScript: 2000 +  
+HTML(excluding Documentation): 1000 +  
+JavaScript: 3000 +  
+CSS: 200 +
