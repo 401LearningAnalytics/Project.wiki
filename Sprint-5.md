@@ -16,6 +16,6 @@
 
 **Line of Code:**
 
-**PHP**: 5000 +  
-**HTML**: 1000 +  
-**JavaScript**: 2000 +  
+PHP: 5000 +  
+HTML: 1000 +  
+JavaScript: 2000 +  
