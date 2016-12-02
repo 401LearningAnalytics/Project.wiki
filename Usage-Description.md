@@ -13,7 +13,7 @@ The system has to be Ubuntu or xUbuntu 14.04. The version of Ubuntu 16.04 does n
 Typing following into command terminal:
 <code>sudo apt-get update</code>  
 <code>sudo apt-get install apache2</code>  
-Test if Apache working or not, go to http://localhost
+Test if Apache working or not, go to http://127.0.0.1
 
 
 ##Usage
