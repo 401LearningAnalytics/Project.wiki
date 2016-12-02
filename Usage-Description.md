@@ -21,6 +21,16 @@ Test if Apache working or not, go to http://127.0.0.1
 During the installation, your server will ask you to select and confirm a password for the MySQL "root" user. This is an administrative account in MySQL that has increased privileges. Think of it as being similar to the root account for the server itself (the one you are configuring now is a MySQL-specific account however).
 
 
+###3. Install PHP  
+<code>sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt</code>  
+Test if PHP is working or not, typing following in terminal:  
+<code>sudo gedit /var/www/html/info.php</code>  
+Copy and Paste  
+<?php  
+phpinfo();  
+?>  
+into info.php.  
+
 ##Usage
 
 ###Adding Data:  
