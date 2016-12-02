@@ -10,6 +10,9 @@ The system has to be Ubuntu or xUbuntu 14.04. The version of Ubuntu 16.04 does n
 ##Installation Steps
 
 ###1. Install Apache
+<code>sudo apt-get update
+      sudo apt-get install apache2</code>
+
 
 
 ##Usage
