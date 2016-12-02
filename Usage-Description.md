@@ -30,6 +30,7 @@ Copy and Paste
 phpinfo();  
 ?>  
 into info.php.  
+Then go to http://127.0.0.1/info.php
 
 ##Usage
 
