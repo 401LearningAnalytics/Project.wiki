@@ -1,3 +1,9 @@
 [UI Improvement](https://github.com/401LearningAnalytics/Project/tree/master/ui/main/usage)
 
 [Gantt Chart](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%205%20Doc/Updated%20Gantt%20Chart.pdf)  
+
+[Documentation]
+(https://rawgit.com/401LearningAnalytics/Project/master/doc/doc.html)  
+
+[Usage Description]
+(https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
