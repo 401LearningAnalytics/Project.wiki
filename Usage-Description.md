@@ -66,8 +66,17 @@ Put these csv files into csv_file folder.
 Then new data will be shown on those charts.
   
 ###UI:  
-On clicking the dots on the chart in the main course pages, it redirects to the corresponding the individual student page, in which there're charts of all the courses the charts show each component and the grades in them that the students get for each of the courses
-  
-for components that students didn't finish or courses the students didn't take, the chart will not show; only the columns of courses taken
-  
-for the course that students take but didn't complete the quiz, the module names will not be shown on the chart   
+The user is greeted with the startpage to choose the "Instructor" view or the "Admin" functions. 
+
+The "Admin" page allows the user to upload the zip file provided by Coursea to be able to visualize the data inside. 
+
+The instructor page gives a view of all the uploaded courses and a few summary statistics about each. 
+
+By clicking on the course title, the user gets a view of that courses data visualized through 3 graphs and the summary statistics as before. These three charts include: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A scatter plot of performance over time finished for each student that has taken or is taking the course. This is an interactive chart that can be zoomed and moved around to better distinguish individual students.
+By clicking the dots on the chart, it redirects to the corresponding the individual student page, in which their assessment grades are graphed for each course they have taken. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The second graph on the course page is a stacked bar graph for each assessments performance over the whole class. This graph shows the percentage of students distributed into 4 categories according to their grades. By clicking on the legend corresponding to a group, that group disappears from the chart enhancing the comparison of the others. By hovering on the bar for a specific group in an assessment, a view of the average and the standard deviation across that group pops up over. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The last graph in the student page is visualizing the averages across all the assessments in that course through a line chart. This helps the instructor get a better comparison of the averages across the assessments in a course. By hovering on the dot for a specific assessment, a view of the average and the standard deviation across that assessment pops up over
