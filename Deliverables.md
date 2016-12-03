@@ -4,7 +4,7 @@
 
 [Project Management](https://github.com/401LearningAnalytics/Project/wiki/Project-Management)
 
-[Test Documentation](https://github.com/401LearningAnalytics/Project/blob/master/UiTest/README.txt)
+[Test Documentation](https://github.com/401LearningAnalytics/Project/wiki/Test-Documentation)
 
 [Client Documentation](https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
 
