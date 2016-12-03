@@ -47,7 +47,7 @@ and select zip file provided by Coursea which contains all csv files to upload t
 
 After uploading, using a text editor to open concsv.php  
 [ex. <code>sudo gedit /var/www/html/Project/ui/main/usage/concsv.php</code>]  
-Change the name of the filename in line 19 and course_id in line 30.
+Change the name of the filename in line 19 and course_id in line 30. The course information could be found in courses.csv.  
 If the new data of the course is  
                  Introduction to Software Product Management, change to intro.csv and DYv7azSfEeWgIQ7IEhB31Q  
                  Agile Planning for Software Products, change to agile_plan.csv and NpTR4zVwEeWfzhKP8GtZlQ  
