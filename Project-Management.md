@@ -1,3 +1,5 @@
+##[Gantt Chart](https://github.com/401LearningAnalytics/Project/blob/master/Sprint%205%20Doc/Updated%20Gantt%20Chart.pdf)  
+
 ## Sprint 1:
 
 **Planning**:  
