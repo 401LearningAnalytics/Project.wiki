@@ -43,7 +43,7 @@ To create database and all the tables, open webpage /server_side/create_database
 need to set Max Upload Size and Max Post Size in php.init to allow large file uploading
 
 If the instructor wants to add more data into the database, go to http://162.246.157.230/Project/server_side/index.php
-and select needed csv files to upload to database.
+and select zip file provided by Coursea which contains all csv files to upload to database.
 
 After uploading, using a text editor to open concsv.php  
 [ex. <code>sudo gedit /var/www/html/Project/ui/main/usage/concsv.php</code>]  
