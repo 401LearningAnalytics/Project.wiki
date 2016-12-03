@@ -8,6 +8,6 @@
 
 [Client Documentation](https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
 
-[Presentation]()
+[Presentation](https://github.com/401LearningAnalytics/Project/blob/master/doc/Final%20Pres.pptx)
 
 [Screen-cast]()
