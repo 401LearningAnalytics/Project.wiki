@@ -8,6 +8,6 @@
 
 [Client Documentation](https://github.com/401LearningAnalytics/Project/wiki/Usage-Description)
 
-[Presentation](https://github.com/401LearningAnalytics/Project/blob/master/doc/Final%20Pres.pptx)
+[Presentation](https://github.com/401LearningAnalytics/Project/blob/master/doc/Learner%20Analytics.pdf)
 
 [Screen-cast](https://github.com/401LearningAnalytics/Project/blob/master/doc/401%20Learner%20Analytics.mp4)
