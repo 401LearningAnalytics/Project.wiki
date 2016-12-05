@@ -39,7 +39,7 @@ AS2, Testing
 
 PHP: 2961 
 
-HTML(excluding Documentation): 1084 
+HTML: 1084 
 
 JavaScript: 417 
 
