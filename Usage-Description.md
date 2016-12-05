@@ -46,7 +46,8 @@ If the instructor wants to add more data into the database, go to http://162.246
 and select zip file provided by Coursea which contains all csv files to upload to database.
 
 After uploading, using a text editor to open concsv.php  
-[ex. <code>sudo gedit /var/www/html/Project/ui/main/usage/concsv.php</code>]  
+ex.  
+    <code>sudo gedit /var/www/html/Project/ui/main/usage/concsv.php</code>  
 Change the name of the filename in line 19 and course_id in line 30. The course information could be found in courses.csv.  
 If the new data of the course is  
                  Introduction to Software Product Management, change to intro.csv and DYv7azSfEeWgIQ7IEhB31Q  
@@ -61,7 +62,8 @@ http://162.246.157.230/Project/ui/main/usage/concsv.php
 and you will get a csv file. The location of the file is the browser default download location.
   
 Put these csv files into csv_file folder.  
-[ex. <code>sudo mv intro.csv agile_plan.csv /var/www/html/Project/ui/main/usage/csv_file</code>]
+ex.  
+<code>sudo mv intro.csv agile_plan.csv /var/www/html/Project/ui/main/usage/csv_file</code>  
   
 Then new data will be shown on those charts.
   
