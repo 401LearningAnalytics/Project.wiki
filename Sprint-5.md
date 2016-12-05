@@ -38,6 +38,9 @@ AS2, Testing
 ## Line of Code:
 
 PHP: 2961 
+
 HTML(excluding Documentation): 1084 
+
 JavaScript: 417 
+
 CSS: 179
