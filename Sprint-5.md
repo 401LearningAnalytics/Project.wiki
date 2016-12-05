@@ -44,3 +44,5 @@ HTML: 1084
 JavaScript: 417 
 
 CSS: 179
+
+Python: 93
