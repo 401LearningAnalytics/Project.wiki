@@ -37,12 +37,12 @@ AS2, Testing
   
 ## Line of Code:
 
-PHP: 2961 
+PHP: 4968 
 
-HTML: 1084 
+HTML: 2184 
 
-JavaScript: 417 
+JavaScript: 617 
 
-CSS: 179
+CSS: 379
 
-Python: 93
+Python: 193
