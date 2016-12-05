@@ -10,4 +10,4 @@
 
 [Presentation](https://github.com/401LearningAnalytics/Project/blob/master/doc/Learner%20Analytics.pdf)
 
-[Screen-cast](https://github.com/401LearningAnalytics/Project/blob/master/doc/401%20Learner%20Analytics.mp4)
+[Screen-cast](https://www.youtube.com/watch?v=_gPos8d5E3w&feature=youtu.be)
