@@ -41,7 +41,7 @@ PHP: 4968
 
 HTML: 2184 
 
-JavaScript: 617 
+JavaScript: 1217 
 
 CSS: 379
 
