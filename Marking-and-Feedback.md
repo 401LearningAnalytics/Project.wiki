@@ -50,3 +50,18 @@
 * UI needs work
 
 **Project Managment [10/10]**
+
+## **Sprint 4 [95/100]**
+
+Code [55/55]
+
+Documentation [5/10]
+
+Not the right type of compiled documentation.
+
+Testing [25/25]
+
+Project Management [10/10]
+
+## **Sprint 5 [95/100]**
+Handwritten documentation
